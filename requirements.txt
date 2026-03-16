@@ -1,0 +1,6 @@
+Flask
+pymupdf
+Pillow
+requests
+docx2pdf
+gunicorn
